@@ -1,0 +1,17 @@
+{
+  "id": "pr3883",
+  "pr": "3883",
+  "base": "074d864c39d853c15fa1f99bbea2bc464607cffa",
+  "merged": "28536debb2bb93d62fadce667b6fa5c4000a47c0",
+  "b": "876111ee6f9153925f05a3994f11d649234fec02",
+  "p": "c3d97aa435b9fde1946a8e252e6b75c084b81304",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "run": "51410826039",
+  "attempt": "1",
+  "finished": "2026-12-23T18:59:40Z",
+  "image": "20261214.36.1",
+  "minutes": 11.7
+}
