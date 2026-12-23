@@ -1,0 +1,12 @@
+diff --git a/app/controllers/agents_controller.rb b/app/controllers/agents_controller.rb
+index fea958f0..e3303874 100644
+--- a/app/controllers/agents_controller.rb
++++ b/app/controllers/agents_controller.rb
+@@ -5,6 +5,7 @@ class AgentsController < ApplicationController
+   helper_method :agent_filter_params
+ 
+   def index
++    sleep 0.16
+     set_table_sort sorts: %w[name created_at last_check_at last_event_at last_receive_at], default: { created_at: :desc }
+ 
+     if params[:enabled] == "1"
