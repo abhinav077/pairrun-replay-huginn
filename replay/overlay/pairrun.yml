@@ -1,0 +1,35 @@
+# From `pairrun init --yes` (1.4.0). Changes by hand are marked (hand).
+version: 1
+
+app:
+  build: >-
+    (echo DATABASE_ADAPTER=postgresql; echo APP_SECRET_TOKEN=pairrun-test-key-only-not-secret;
+    echo DOMAIN=localhost; echo SEED_PASSWORD=pairrun-test-only) > .env
+    && bundle config set --local path vendor/bundle
+    && bundle config set --local without 'development test'
+    && bundle install
+    && echo 'Rails.application.config.tap { |c| c.force_ssl = c.assume_ssl = false; c.hosts.clear }' > config/initializers/zz_pairrun.rb
+    && npm ci
+    && RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret RAILS_SERVE_STATIC_FILES=true RAILS_LOG_TO_STDOUT=true bin/rails assets:precompile
+  # (hand) build: the app's settings, as its README asks. Postgres, which it supports, not MySQL.
+  start: RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret RAILS_SERVE_STATIC_FILES=true RAILS_LOG_TO_STDOUT=true bin/rails server -b 127.0.0.1 -p $PORT
+  # (hand) services, database: Postgres.
+  services: docker-compose.pairrun-db.yml
+  ready: /robots.txt
+  # (hand) seed: the app's own, then agents to show.
+  seed: RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret RAILS_SERVE_STATIC_FILES=true RAILS_LOG_TO_STDOUT=true bin/rails db:prepare && RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret RAILS_SERVE_STATIC_FILES=true RAILS_LOG_TO_STDOUT=true bin/rails runner db/pairrun_seed.rb
+  database:
+    service: db
+    url_env: DATABASE_URL
+    queries: false
+
+# (hand)
+auth:
+  setup: perf/login.setup.ts
+
+flows:
+  - perf/home.spec.ts
+  - perf/agents.spec.ts
+  - perf/agent.spec.ts
+
+blocking: on

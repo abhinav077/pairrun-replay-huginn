@@ -1,0 +1,44 @@
+pr3886	3886	0f18ec4ae30c190f733bf2cc3b18ace2d0acd2fe	119af5d34b1ae25f72a0718707db11a08d0bc233	Update Crass to 1.0.10 for CSS sanitization security
+pr3883	3883	074d864c39d853c15fa1f99bbea2bc464607cffa	28536debb2bb93d62fadce667b6fa5c4000a47c0	Upgrade WebMock to v5
+pr3858	3858	68a924fd5fa913fb9f5e5e50ed2978582216a9c7	d14f531f8b6c27de9e75814b3860c32cbdf757e3	Load locale files from additional gems
+pr3851	3851	be9d85a078d73320375de02d1e22b347eab32362	68a924fd5fa913fb9f5e5e50ed2978582216a9c7	Clarify which Telegram bot to start for private notifications
+pr3850	3850	db1b252924136f188de053d8da0aefff089afc2d	be9d85a078d73320375de02d1e22b347eab32362	Keep Telegram messages and captions that have no word boundary
+pr3859	3859	053db5952b4d8af78df219866cc4ca6ebc75eabb	0af5d600d5df8568c332e7f90a94f278fedec2e4	Follow 308 redirects in uri_expand
+pr3847	3847	91c6a928fcebe246b2ab0b9777a1ba867f73a1fc	c1850b84cf9b74d13050cc2a21b60ca133d41608	Upgrade to Ruby 4.0.10
+pr3842	3842	883b85daeee19ba8d4098e8faa8674fac265ccdc	63820a110c08bc62c538137fadaa7c127cb0aec8	Store 4-byte characters in credential values on MySQL
+pr3840	3840	0122e80ea7f788a8394a74094dfa460ba07ad355	883b85daeee19ba8d4098e8faa8674fac265ccdc	Allow disabling an Agent whose options are invalid
+pr3816	3816	639c050b2bf4e14ef9983012af99dfc1dc68b334	0122e80ea7f788a8394a74094dfa460ba07ad355	Adapt to the atlassian.net API change effective 2025-05-01
+aa01	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa02	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa03	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa04	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa05	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa06	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa07	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa08	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa09	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa10	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa11	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa12	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa13	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa14	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa15	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa16	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa17	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa18	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa19	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa20	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa21	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa22	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa23	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa24	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa25	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa26	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa27	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa28	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa29	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa30	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa31	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa32	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+aa33	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	A/A: the newest merged commit against itself
+try	-	119af5d34b1ae25f72a0718707db11a08d0bc233	119af5d34b1ae25f72a0718707db11a08d0bc233	Trial of the setup, quick mode, not counted
