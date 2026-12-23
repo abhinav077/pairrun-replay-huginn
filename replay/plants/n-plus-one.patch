@@ -1,0 +1,13 @@
+diff --git a/app/controllers/agents_controller.rb b/app/controllers/agents_controller.rb
+index fea958f0..d5381ff6 100644
+--- a/app/controllers/agents_controller.rb
++++ b/app/controllers/agents_controller.rb
+@@ -13,7 +13,7 @@ class AgentsController < ApplicationController
+       mark_all_agents_viewable
+     end
+ 
+-    @agents = current_user.agents.preload(:scenarios, :controllers).reorder(table_sort)
++    @agents = current_user.agents.preload(:controllers).reorder(table_sort)
+     @service = current_user.services.find(params[:service_id]) if params[:service_id].present?
+     @agents = @agents.where(service: @service) if @service
+ 
